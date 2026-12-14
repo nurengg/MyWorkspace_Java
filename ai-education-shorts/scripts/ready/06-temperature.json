@@ -1,0 +1,69 @@
+{
+  "id": "06-temperature",
+  "title": "The hidden dial inside AI #shorts",
+  "beats": [
+    {
+      "text": "You're using AI on one setting",
+      "hl": "setting",
+      "dur": 2.4
+    },
+    {
+      "text": "and don't know the dial exists.",
+      "hl": "dial",
+      "dur": 2.4
+    },
+    {
+      "text": "It's called temperature.",
+      "hl": "temperature",
+      "dur": 2.2
+    },
+    {
+      "text": "Low: it picks the safest word.",
+      "hl": "safest",
+      "dur": 2.6
+    },
+    {
+      "text": "Same answer, every time.",
+      "hl": "Same",
+      "dur": 2.2
+    },
+    {
+      "text": "High: it takes risks.",
+      "hl": "risks",
+      "dur": 2.0
+    },
+    {
+      "text": "More creative, more mistakes.",
+      "hl": "creative",
+      "dur": 2.4
+    },
+    {
+      "text": "Chat apps pick it for you.",
+      "hl": "for you",
+      "dur": 2.2
+    },
+    {
+      "text": "Developer tools let you set it.",
+      "hl": "set it",
+      "dur": 2.4
+    },
+    {
+      "text": "Facts? Go low. Ideas? Go high.",
+      "hl": "low",
+      "dur": 2.8
+    },
+    {
+      "text": "Now you know the dial exists.",
+      "hl": "dial",
+      "dur": 2.4
+    }
+  ],
+  "description": "Temperature controls how predictable or creative an AI's word choices are. Here's when to go low or high.\n\nOne AI idea, 30 seconds. Follow for the next one.",
+  "hashtags": [
+    "#ai",
+    "#chatgpt",
+    "#llm",
+    "#aitips",
+    "#learnai"
+  ]
+}

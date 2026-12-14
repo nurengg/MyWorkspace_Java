@@ -1,0 +1,69 @@
+{
+  "id": "03-ask-first",
+  "title": "Stop typing questions into ChatGPT #shorts",
+  "beats": [
+    {
+      "text": "Stop typing questions into ChatGPT.",
+      "hl": "Stop",
+      "dur": 2.8
+    },
+    {
+      "text": "You're getting the worst version",
+      "hl": "worst",
+      "dur": 2.4
+    },
+    {
+      "text": "of every answer.",
+      "hl": "every",
+      "dur": 1.8
+    },
+    {
+      "text": "It doesn't know your situation,",
+      "hl": "situation",
+      "dur": 2.6
+    },
+    {
+      "text": "so it guesses the average one.",
+      "hl": "average",
+      "dur": 2.6
+    },
+    {
+      "text": "Add one line:",
+      "hl": "one line",
+      "dur": 1.8
+    },
+    {
+      "text": "\"Ask me 3 questions",
+      "hl": "3 questions",
+      "dur": 2.2
+    },
+    {
+      "text": "before you answer.\"",
+      "hl": "before",
+      "dur": 2.0
+    },
+    {
+      "text": "Now it answers for you,",
+      "hl": "you",
+      "dur": 2.4
+    },
+    {
+      "text": "not for everyone.",
+      "hl": "everyone",
+      "dur": 2.0
+    },
+    {
+      "text": "Try it on your next question.",
+      "hl": "next",
+      "dur": 2.4
+    }
+  ],
+  "description": "AI defaults to the average answer because it doesn't know your situation. One line fixes that.\n\nOne AI idea, 30 seconds. Follow for the next one.",
+  "hashtags": [
+    "#chatgpt",
+    "#prompting",
+    "#aitips",
+    "#productivity",
+    "#learnai"
+  ]
+}

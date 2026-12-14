@@ -1,0 +1,69 @@
+{
+  "id": "05-tokens",
+  "title": "AI doesn't read your words #shorts",
+  "beats": [
+    {
+      "text": "AI doesn't read your words.",
+      "hl": "words",
+      "dur": 2.4
+    },
+    {
+      "text": "It reads chunks.",
+      "hl": "chunks",
+      "dur": 2.0
+    },
+    {
+      "text": "\"Strawberry\" isn't 10 letters to it.",
+      "hl": "letters",
+      "dur": 2.8
+    },
+    {
+      "text": "It's a few pieces,",
+      "hl": "pieces",
+      "dur": 2.0
+    },
+    {
+      "text": "each turned into a number.",
+      "hl": "number",
+      "dur": 2.4
+    },
+    {
+      "text": "That's why some AIs",
+      "hl": "some AIs",
+      "dur": 1.8
+    },
+    {
+      "text": "struggle to count letters",
+      "hl": "count",
+      "dur": 2.2
+    },
+    {
+      "text": "or spell words backwards.",
+      "hl": "backwards",
+      "dur": 2.2
+    },
+    {
+      "text": "It never saw the letters.",
+      "hl": "never",
+      "dur": 2.4
+    },
+    {
+      "text": "Only the chunks.",
+      "hl": "chunks",
+      "dur": 2.0
+    },
+    {
+      "text": "AI doesn't read your words...",
+      "hl": "words",
+      "dur": 2.4
+    }
+  ],
+  "description": "Language models split text into tokens - chunks turned into numbers - not letters. That explains some very weird mistakes.\n\nOne AI idea, 30 seconds. Follow for the next one.",
+  "hashtags": [
+    "#ai",
+    "#chatgpt",
+    "#tokens",
+    "#howaiworks",
+    "#learnai"
+  ]
+}

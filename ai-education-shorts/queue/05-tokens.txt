@@ -1,0 +1,9 @@
+TITLE
+AI doesn't read your words #shorts
+
+DESCRIPTION
+Language models split text into tokens - chunks turned into numbers - not letters. That explains some very weird mistakes.
+
+One AI idea, 30 seconds. Follow for the next one.
+
+#ai #chatgpt #tokens #howaiworks #learnai

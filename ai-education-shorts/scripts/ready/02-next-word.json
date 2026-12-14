@@ -1,0 +1,69 @@
+{
+  "id": "02-next-word",
+  "title": "AI doesn't understand you. It's guessing. #shorts",
+  "beats": [
+    {
+      "text": "You think AI understands you.",
+      "hl": "understands",
+      "dur": 2.6
+    },
+    {
+      "text": "It's guessing your next word.",
+      "hl": "guessing",
+      "dur": 2.6
+    },
+    {
+      "text": "Every reply is built",
+      "hl": "built",
+      "dur": 1.8
+    },
+    {
+      "text": "one word at a time.",
+      "hl": "one word",
+      "dur": 2.2
+    },
+    {
+      "text": "It asks: what word",
+      "hl": "what word",
+      "dur": 2.0
+    },
+    {
+      "text": "most likely comes next?",
+      "hl": "likely",
+      "dur": 2.4
+    },
+    {
+      "text": "Then again. And again.",
+      "hl": "again",
+      "dur": 2.2
+    },
+    {
+      "text": "That's the whole trick,",
+      "hl": "whole trick",
+      "dur": 2.4
+    },
+    {
+      "text": "at enormous scale.",
+      "hl": "enormous",
+      "dur": 2.2
+    },
+    {
+      "text": "Better question = better guess.",
+      "hl": "Better",
+      "dur": 2.8
+    },
+    {
+      "text": "So when it 'understands' you...",
+      "hl": "understands",
+      "dur": 2.6
+    }
+  ],
+  "description": "Every AI reply is built one word at a time by predicting what comes next. That's why how you ask matters.\n\nOne AI idea, 30 seconds. Follow for the next one.",
+  "hashtags": [
+    "#ai",
+    "#chatgpt",
+    "#howaiworks",
+    "#learnai",
+    "#llm"
+  ]
+}

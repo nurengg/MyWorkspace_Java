@@ -1,0 +1,74 @@
+{
+  "id": "04-static",
+  "title": "Every AI image starts as static #shorts",
+  "beats": [
+    {
+      "text": "Every AI image you've seen",
+      "hl": "image",
+      "dur": 2.4
+    },
+    {
+      "text": "started as static.",
+      "hl": "static",
+      "dur": 2.2
+    },
+    {
+      "text": "Pure random noise.",
+      "hl": "noise",
+      "dur": 2.0
+    },
+    {
+      "text": "The AI removes a little noise,",
+      "hl": "removes",
+      "dur": 2.6
+    },
+    {
+      "text": "guided by your prompt.",
+      "hl": "prompt",
+      "dur": 2.2
+    },
+    {
+      "text": "Then a little more.",
+      "hl": "more",
+      "dur": 1.8
+    },
+    {
+      "text": "Dozens of steps later,",
+      "hl": "steps",
+      "dur": 2.2
+    },
+    {
+      "text": "a face appears.",
+      "hl": "face",
+      "dur": 2.0
+    },
+    {
+      "text": "It never 'drew' anything.",
+      "hl": "drew",
+      "dur": 2.4
+    },
+    {
+      "text": "It cleaned up noise until",
+      "hl": "cleaned",
+      "dur": 2.4
+    },
+    {
+      "text": "it looked like what you asked for.",
+      "hl": "asked",
+      "dur": 2.6
+    },
+    {
+      "text": "Every AI image you've seen...",
+      "hl": "image",
+      "dur": 2.4
+    }
+  ],
+  "description": "Image generators start from random noise and remove it step by step, steered by your prompt.\n\nOne AI idea, 30 seconds. Follow for the next one.",
+  "hashtags": [
+    "#ai",
+    "#aiart",
+    "#midjourney",
+    "#howaiworks",
+    "#learnai"
+  ]
+}
